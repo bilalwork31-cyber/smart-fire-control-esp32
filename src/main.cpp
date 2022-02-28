@@ -65,6 +65,7 @@ void setup() {
   delay(2000);
   gsm("AT", 1000);
   gsm("AT+CMGF=1", 1000);
+  gsm("AT+CSCS=\"GSM\"", 1000);
   gsmok = 1;
   Serial.println("start");
 }
