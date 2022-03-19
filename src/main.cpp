@@ -40,7 +40,7 @@ void pumpOn() {
 }
 
 void pumpOff() {
-  if (millis() - pumpT > 15000) {
+  if (pump == 1 && millis() - pumpT > 15000) {
     digitalWrite(relay, LOW);
     pump = 0;
     pumpT = 0;
